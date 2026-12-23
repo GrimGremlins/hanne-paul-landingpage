@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="9 12 84 120.4">
+<defs>
+<linearGradient id="a" gradientUnits="userSpaceOnUse" x1="10" y1="14" x2="64" y2="53"><stop stop-color="#4fdcc0"/><stop offset="1" stop-color="#5fcfbd"/></linearGradient>
+<linearGradient id="b" gradientUnits="userSpaceOnUse" x1="12" y1="90" x2="66" y2="54"><stop stop-color="#74d6a4"/><stop offset=".5" stop-color="#a8e27f"/><stop offset="1" stop-color="#eaea3a"/></linearGradient>
+<linearGradient id="c" gradientUnits="userSpaceOnUse" x1="36" y1="91" x2="92" y2="54"><stop stop-color="#6fc0f2"/><stop offset=".5" stop-color="#8f9bdb"/><stop offset="1" stop-color="#a447a8"/></linearGradient>
+<linearGradient id="d" gradientUnits="userSpaceOnUse" x1="36" y1="92" x2="92" y2="130"><stop stop-color="#7c2a86"/><stop offset="1" stop-color="#a23aa4"/></linearGradient>
+</defs>
+<path fill="url(#a)" d="M10 14.6 12 13 70.5 52.6H31L10 20Z"/>
+<path fill="url(#b)" d="M31 52.6H70.5L12 91.6 10 90V85Z"/>
+<path fill="url(#c)" d="M71 91.8H31.5L90 52.8 92 54.4V59.4Z"/>
+<path fill="url(#d)" d="M71 91.8H31.5L90 131.4 92 129.8V124.4Z"/>
+</svg>

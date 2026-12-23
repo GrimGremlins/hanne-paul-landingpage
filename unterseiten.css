@@ -1,0 +1,30 @@
+:root { color-scheme: light; --papier: #f3f5f2; --tinte: #1d1428; --violett: #6a2382;
+  --rand: clamp(1.25rem, 12vw, 12rem); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--papier); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { color: var(--tinte); font: 400 clamp(1.0625rem, 1rem + 0.25vw, 1.125rem)/1.65 "Schibsted Grotesk", system-ui, sans-serif;
+  overflow-wrap: break-word; hyphens: auto; }
+header, main, footer {
+  padding-left: max(var(--rand), env(safe-area-inset-left));
+  padding-right: max(1.25rem, env(safe-area-inset-right)); }
+header { padding-top: max(1.5rem, env(safe-area-inset-top)); }
+main > *, footer nav { max-width: 60ch; }
+main { padding-top: clamp(3rem, 9vh, 6rem); padding-bottom: 5rem; }
+a { color: var(--violett); text-underline-offset: 0.18em; }
+a:focus-visible { outline: 2px solid var(--violett); outline-offset: 3px; }
+.marke { display: inline-flex; align-items: center; gap: 0.75rem; color: var(--tinte); text-decoration: none;
+  font: 650 1.25rem/1 "Piazzolla", Georgia, serif; }
+h1, h2, h3 { font-family: "Piazzolla", Georgia, serif; font-weight: 650; font-style: normal; line-height: 1.2; text-wrap: balance; }
+h1 { font-size: clamp(1.9rem, 1.3rem + 2.6vw, 3rem); margin-bottom: 2.5rem; }
+h2 { font-size: 1.4rem; margin: 2.75rem 0 0.9rem; }
+h3 { font-size: 1.125rem; margin: 1.75rem 0 0.4rem; }
+p, ul { margin-bottom: 1rem; }
+ul { padding-left: 1.2rem; }
+li { margin-bottom: 0.5rem; }
+footer { padding-top: 2rem; padding-bottom: max(2.5rem, env(safe-area-inset-bottom));
+  border-top: 1px solid rgb(29 20 40 / 0.18); }
+footer nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.75rem; }
+footer a { display: inline-block; padding-block: 0.5rem; }
+footer a[aria-current] { color: var(--tinte); }
+.urheber { margin: 0.75rem 0 0; }
+.urheber a { text-decoration: underline; cursor: pointer; }
