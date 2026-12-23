@@ -21,10 +21,11 @@ h3 { font-size: 1.125rem; margin: 1.75rem 0 0.4rem; }
 p, ul { margin-bottom: 1rem; }
 ul { padding-left: 1.2rem; }
 li { margin-bottom: 0.5rem; }
-footer { padding-top: 2rem; padding-bottom: max(2.5rem, env(safe-area-inset-bottom));
+footer { padding-top: 0.75rem; padding-bottom: max(1rem, env(safe-area-inset-bottom));
   border-top: 1px solid rgb(29 20 40 / 0.18); }
+footer { font-size: 0.9375rem; }
 footer nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.75rem; }
 footer a { display: inline-block; padding-block: 0.5rem; }
 footer a[aria-current] { color: var(--tinte); }
-.urheber { margin: 0.75rem 0 0; }
+.urheber { margin: 0; }
 .urheber a { text-decoration: underline; cursor: pointer; }

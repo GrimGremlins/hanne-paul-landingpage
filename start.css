@@ -71,6 +71,12 @@ address strong{font:680 1.7rem/1.4 var(--titel);color:var(--tinte)}
 }
 @media(max-width:480px){.name span{display:none}.knopf{white-space:nowrap}}
 @media(max-height:520px){.text h1,.text h2{font-size:2.5rem}.text p{margin-top:.6rem}.knopf{margin-top:.8rem}}
-.urheber{flex-basis:100%;margin:0}
-.urheber a{display:inline-block;padding:.6rem .4rem .6rem 0}
-.urheber a{text-decoration:underline;cursor:pointer}
+/* Fußzeile knapp: am Rechner eine Zeile, am Handy zwei */
+.fuss{align-items:center;gap:0 2rem;padding:.5rem var(--rand) calc(.5rem + env(safe-area-inset-bottom));font-size:.9375rem}
+.urheber a{display:inline-block;padding:.6rem 0;text-decoration:underline;cursor:pointer}
+@media(max-width:820px){
+ .kontakt{padding-bottom:2rem}
+ .fuss{font-size:.875rem}.fuss>span{display:none}
+ .fuss nav{flex-basis:100%;gap:0 1.25rem}.fuss a{padding:.7rem 0}
+}
+@media(min-width:350px) and (max-width:600px){.fuss nav a:last-child{margin-right:45%}.urheber{margin:-2.75rem 0 0 auto}}
