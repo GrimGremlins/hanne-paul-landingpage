@@ -9,6 +9,7 @@
     v.muted = true;
     v.preload = 'auto';
     v.addEventListener('loadeddata', () => { v.classList.add('da'); neu = true; }, { once: true });
+    v.addEventListener('canplaythrough', () => { neu = true; }, { once: true });
     v.load();
   };
   const spielt = (v, an) => { if (v.dataset.spulen !== undefined) return; if (an && v.paused) v.play().catch(() => {}); else if (!an && !v.paused) v.pause(); };
@@ -86,7 +87,7 @@
       const sichtbar = da && i >= vorn && (i === 0 || p > WECHSEL[i - 1][0]);
       if (i < vorn) a.style.visibility = 'hidden'; else if (i === 0) a.style.visibility = 'visible';
       if (i === 0 || p > WECHSEL[i - 1][0] - 1) laden(filme[i]);
-      spielt(filme[i], sichtbar);
+      spielt(filme[i], sichtbar); if (sichtbar && filme[i].readyState === 4 && filme[i + 1]) laden(filme[i + 1]); // läuft der Film flüssig, holt der nächste schon auf
     });
     const bau = filme[3];
     if (bau.duration && bau.readyState > 1 && !bau.seeking) {
