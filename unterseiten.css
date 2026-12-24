@@ -28,4 +28,6 @@ footer nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.75rem; }
 footer a { display: inline-block; padding-block: 0.5rem; }
 footer a[aria-current] { color: var(--tinte); }
 .urheber { margin: 0; }
-.urheber a { text-decoration: underline; cursor: pointer; }
+.urheber a { text-decoration: none; }
+.urheber a:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: .25em; }
+.urheber i { font-style: normal; color: #d8301f; }
